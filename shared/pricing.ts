@@ -1,0 +1,3 @@
+export const HIREREADY_PRICE_INR = 199;
+export const HIREREADY_AMOUNT_PAISE = HIREREADY_PRICE_INR * 100;
+export const HIREREADY_CURRENCY = "INR" as const;

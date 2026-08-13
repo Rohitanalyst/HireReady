@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786287242320,
+      "tag": "0000_cool_vertigo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786287979982,
+      "tag": "0001_early_eddie_brock",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786426616581,
+      "tag": "0002_rapid_night_thrasher",
+      "breakpoints": true
+    }
+  ]
+}
